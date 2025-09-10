@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mudenda Mudenda | Portfolio</title>
+  <style>
+    :root{--dark:#252525;--mint:#00ff8c;--light:#f5f5f5;--muted:#999}
+    *{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',sans-serif}
+    body{background:var(--dark);color:var(--light);line-height:1.6;scroll-behavior:smooth}
+    header,section{padding:60px 20px;max-width:900px;margin:auto}
+    header{text-align:center}
+    header img{width:160px;height:160px;border-radius:50%;object-fit:cover;border:4px solid var(--mint)}
+    h1{font-size:2.4rem;margin:.2em 0}
+    .tagline{font-size:1.2rem;color:var(--mint)}
+    nav{display:flex;justify-content:center;gap:1rem;margin-top:1rem}
+    nav a{background:var(--mint);color:var(--dark);padding:.5em 1em;border-radius:20px;text-decoration:none;font-weight:600}
+    nav a:hover{opacity:.8}
+    h2{margin-bottom:.6em;border-left:4px solid var(--mint);padding-left:.6em}
+    .projects{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+    .card{background:var(--light);color:var(--dark);padding:1rem;border-radius:8px}
+    .card img{width:100%;height:140px;object-fit:cover;border-radius:4px}
+    .blog-entry{margin-bottom:2rem}
+    .blog-entry small{color:var(--muted)}
+    form{display:grid;gap:.8rem}
+    input,textarea{width:100%;padding:.6em;border:none;border-radius:4px}
+    button{background:var(--mint);color:var(--dark);border:none;padding:.7em;border-radius:4px;cursor:pointer;font-weight:600}
+    button:hover{opacity:.9}
+    footer{text-align:center;padding:30px 20px;font-size:.9em;color:var(--muted)}
+    audio{display:none}
+    @media(max-width:600px){nav{flex-direction:column;align-items:center}}
+  </style>
+  <link rel="icon" href="logo.png">
+</head>
+<body>
+
+<header id="home">
+  <!-- YOUR REAL PHOTO -->
+  <img src="https://i.imgur.com/3zVv6wQ.jpg" alt="Mudenda Mudenda">
+  <h1>Mudenda Mudenda</h1>
+  <p class="tagline">Secondary-school teacher of Business Studies who loves computer & phone repairing and music.</p>
+  <p>Step into my world of business, bytes, and beats. This site showcases my teaching journey, tech repairs, and the rhythms that keep me going.</p>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I live and teach in Copperbelt, Mufulira, Zambia. Since 2022 I’ve been a Business Studies teacher at Kasumba Primary School, where I combine entrepreneurship lessons with hands-on technology and music activities.</p>
+  <p><strong>Key achievement:</strong> Self-taught computer technician; reduced school computer downtime by 70 % through basic repairs and learner involvement.</p>
+
+  <h3>Education</h3>
+  <ul>
+    <li><strong>2019</strong> – University of Zambia<br>Diploma in Business Studies</li>
+  </ul>
+
+  <h3>Skills</h3>
+  <ul>
+    <li>Business Studies & Entrepreneurship</li>
+    <li>Computer & Phone Repair</li>
+    <li>HTML / CSS / Basic JavaScript</li>
+    <li>Classroom Management</li>
+    <li>Music & Event Organisation</li>
+  </ul>
+</section>
+
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <div class="projects">
+    <div class="card">
+      <!-- AI-GENERATED IMAGE -->
+      <img src="https://image.pollinations.ai/prompt/recycled%20phone%20battery%20power%20bank%20diy%20classroom?width=400&height=300&nologo=true" alt="Recycled Power-Bank">
+      <h3>Recycled-Phone Power-Bank Project</h3>
+      <p>Converted old phone batteries into 20 portable power-banks. Learners practised costing, pricing and eco-responsibility; profit funded classroom calculators.</p>
+      <small>Year: 2024 | Tools: Soldering kit, spreadsheets</small>
+    </div>
+    <div class="card">
+      <img src="https://image.pollinations.ai/prompt/whiteboard%20business%20fact%20classroom%20morning?width=400&height=300&nologo=true" alt="Morning Fact Board">
+      <h3>Morning Business Fact Board</h3>
+      <p>Wrote one business fact on the whiteboard daily. Zero-cost routine boosted curiosity and attendance.</p>
+      <small>Year: 2024 | Tools: Marker, curiosity</small>
+    </div>
+    <div class="card">
+      <img src="https://image.pollinations.ai/prompt/chalkboard%20profit%20formula%20math%20classroom?width=400&height=300&nologo=true" alt="Formula Corner">
+      <h3>Blackboard Profit-Formula Corner</h3>
+      <p>Drew a different profit formula every day before the bell. Learners now arrive early to guess the concept—no tech budget needed.</p>
+      <small>Year: 2023 | Tools: Chalk, consistency</small>
+    </div>
+  </div>
+</section>
+
+<section id="blog">
+  <h2>Blog</h2>
+  <article class="blog-entry">
+    <h3>Why I Teach Phone Repair After School</h3>
+    <small>June 2024</small>
+    <p>Fixing screens isn’t just tech—it’s entrepreneurship. Students learn costing, pricing, and customer service while saving parents money and boosting their own confidence.</p>
+    <img src="https://image.pollinations.ai/prompt/teen%20phone%20repair%20workshop?width=400&height=250&nologo=true" alt="Phone repair">
+  </article>
+  <article class="blog-entry">
+    <h3>Music in the Business Classroom</h3>
+    <small>May 2024</small>
+    <p>Starting lessons with a short song boosts mood and memory. I share my playlist that links lyrics to business concepts like branding and teamwork.</p>
+    <img src="https://image.pollinations.ai/prompt/headphones%20desk%20classroom%20vibe?width=400&height=250&nologo=true" alt="Music desk">
+  </article>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:mudendamudenda79@gmail.com">mudendamudenda79@gmail.com</a> | Phone: <a href="tel:+260972496980">+260 972 496 980</a></p>
+  <form action="https://formspree.io/f/xkndkeey" method="POST">
+    <input name="name" placeholder="Your Name" required>
+    <input type="email" name="_replyto" placeholder="Your Email" required>
+    <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<audio id="bgMusic" loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/02/07/audio_2c1a1b5a2b.mp3">
+</audio>
+
+<script>
+  document.addEventListener('DOMContentLoaded',()=>{
+    const audio=document.getElementById('bgMusic');
+    document.body.addEventListener('click',()=>audio.play(),{once:true});
+  });
+</script>
+
+<footer>
+  © 2024 Mudenda M. Built with ❤ and a text editor.
+</footer>
+
+</body>
+</html>
